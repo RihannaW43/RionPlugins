@@ -1,0 +1,62 @@
+[
+  {
+    "Author": "The Boudoir",
+    "Name": "BoudoirTV",
+    "InternalName": "BoudoirTV",
+    "AssemblyVersion": "0.8.1.0",
+    "Description": "Standalone media playback and placeable in-game televisions. Automatic house-based shared viewing on the independent BoudoirTV network.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/RihannaW43/boudoirtv-repo",
+    "Tags": [
+      "video",
+      "tv",
+      "media",
+      "watch party"
+    ],
+    "CategoryTags": [
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Your in-game media player and television.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/latest.zip",
+    "LastUpdate": 1798484100,
+    "DownloadCount": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false
+  },
+  {
+    "Name": "Rion's UI",
+    "InternalName": "Rion",
+    "Author": "Rion",
+    "AssemblyVersion": "0.12.0.0",
+    "Description": "Switch personas and outfits, organise inventory and gearsets, and customise floating chat and radial menus. Use /setup for the guide or /rw settings to configure features.",
+    "Punchline": "Customise your FFXIV interface, chat and wardrobe.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "Tags": [
+      "ui",
+      "chat",
+      "inventory",
+      "wardrobe",
+      "outfits",
+      "personas",
+      "radial"
+    ],
+    "RepoUrl": "https://github.com/RihannaW43/RionPlugins",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion-0.12.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion-0.12.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion-0.12.0.zip",
+    "LastUpdate": 1798483873,
+    "DownloadCount": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
+]
