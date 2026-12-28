@@ -1,4 +1,3 @@
-
 [
   {
     "Author": "The Boudoir",
@@ -24,11 +23,11 @@
     "LoadPriority": 0,
     "Punchline": "Your in-game media player and television.",
     "AcceptsFeedback": true,
-"IconUrl": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/boudoirtv-icon.png",
-"DownloadLinkInstall": "https://github.com/RihannaW43/RionPlugins/releases/download/boudoirtv-v0.8.1/BoudoirTV.zip",
-"DownloadLinkUpdate": "https://github.com/RihannaW43/RionPlugins/releases/download/boudoirtv-v0.8.1/BoudoirTV.zip",
-"DownloadLinkTesting": "https://github.com/RihannaW43/RionPlugins/releases/download/boudoirtv-v0.8.1/BoudoirTV.zip",
- "LastUpdate": 1798484100,
+    "IconUrl": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/boudoirtv-icon.png",
+    "DownloadLinkInstall": "https://github.com/RihannaW43/RionPlugins/releases/download/boudoirtv-v0.8.1/BoudoirTV.zip",
+    "DownloadLinkUpdate": "https://github.com/RihannaW43/RionPlugins/releases/download/boudoirtv-v0.8.1/BoudoirTV.zip",
+    "DownloadLinkTesting": "https://github.com/RihannaW43/RionPlugins/releases/download/boudoirtv-v0.8.1/BoudoirTV.zip",
+    "LastUpdate": 1798484100,
     "DownloadCount": 0,
     "IsHide": false,
     "IsTestingExclusive": false
@@ -37,7 +36,7 @@
     "Name": "Rion's UI",
     "InternalName": "Rion",
     "Author": "Rion",
-    "AssemblyVersion": "0.12.0.0",
+    "AssemblyVersion": "0.13.8.0",
     "Description": "Switch personas and outfits, organise inventory and gearsets, and customise floating chat and radial menus. Use /setup for the guide or /rw settings to configure features.",
     "Punchline": "Customise your FFXIV interface, chat and wardrobe.",
     "ApplicableVersion": "any",
@@ -53,12 +52,13 @@
       "radial"
     ],
     "RepoUrl": "https://github.com/RihannaW43/RionPlugins",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion-0.12.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion-0.12.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion-0.12.0.zip",
-    "LastUpdate": 1798483873,
+    "DownloadLinkInstall": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.8/Rion.zip",
+    "DownloadLinkUpdate": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.8/Rion.zip",
+    "DownloadLinkTesting": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.8/Rion.zip",
+    "LastUpdate": 1798501495,
     "DownloadCount": 0,
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "Changelog": "Live Character preview, inventory drag handling and six starter groups, setup themes and transparency, and local chat history per character."
   }
 ]
