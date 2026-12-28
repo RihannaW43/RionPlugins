@@ -36,7 +36,7 @@
     "Name": "Rion's UI",
     "InternalName": "Rion",
     "Author": "Rion",
-    "AssemblyVersion": "0.13.8.0",
+    "AssemblyVersion": "0.13.9.0",
     "Description": "Switch personas and outfits, organise inventory and gearsets, and customise floating chat and radial menus. Use /setup for the guide or /rw settings to configure features.",
     "Punchline": "Customise your FFXIV interface, chat and wardrobe.",
     "ApplicableVersion": "any",
@@ -52,13 +52,13 @@
       "radial"
     ],
     "RepoUrl": "https://github.com/RihannaW43/RionPlugins",
-    "DownloadLinkInstall": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.8/Rion.zip",
-    "DownloadLinkUpdate": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.8/Rion.zip",
-    "DownloadLinkTesting": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.8/Rion.zip",
-    "LastUpdate": 1798501495,
+    "DownloadLinkInstall": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.9/Rion.zip",
+    "DownloadLinkUpdate": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.9/Rion.zip",
+    "DownloadLinkTesting": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.9/Rion.zip",
+    "LastUpdate": 1798502217,
     "DownloadCount": 0,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "Live Character preview, inventory drag handling and six starter groups, setup themes and transparency, and local chat history per character."
+    "Changelog": "Reorder inventory groups with All and + at the top and Recently added pinned below. Restore the last persona and outfit per character on login. Sync the 3D Equipment preview from the local player."
   }
 ]
