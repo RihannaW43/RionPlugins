@@ -1,3 +1,4 @@
+
 [
   {
     "Author": "The Boudoir",
@@ -23,9 +24,10 @@
     "LoadPriority": 0,
     "Punchline": "Your in-game media player and television.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/RihannaW43/boudoirtv-repo/main/icon.png",
+    "DownloadLinkInstall": "https://github.com/RihannaW43/boudoirtv-repo/releases/download/v0.8.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/RihannaW43/boudoirtv-repo/releases/download/v0.8.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/RihannaW43/boudoirtv-repo/releases/download/v0.8.1/latest.zip",
     "LastUpdate": 1798484100,
     "DownloadCount": 0,
     "IsHide": false,
