@@ -24,7 +24,7 @@
     "LoadPriority": 0,
     "Punchline": "Your in-game media player and television.",
     "AcceptsFeedback": true,
-    "IconUrl": "https://raw.githubusercontent.com/RihannaW43/boudoirtv-repo/main/icon.png",
+"IconUrl": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/boudoirtv-icon.png",
 "DownloadLinkInstall": "https://github.com/RihannaW43/RionPlugins/releases/download/boudoirtv-v0.8.1/BoudoirTV.zip",
 "DownloadLinkUpdate": "https://github.com/RihannaW43/RionPlugins/releases/download/boudoirtv-v0.8.1/BoudoirTV.zip",
 "DownloadLinkTesting": "https://github.com/RihannaW43/RionPlugins/releases/download/boudoirtv-v0.8.1/BoudoirTV.zip",
