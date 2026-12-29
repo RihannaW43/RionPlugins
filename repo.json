@@ -36,7 +36,7 @@
     "Name": "Rion's UI",
     "InternalName": "Rion",
     "Author": "Rion",
-    "AssemblyVersion": "0.13.14.0",
+    "AssemblyVersion": "0.13.15.0",
     "Description": "Switch personas and outfits, organise inventory and gearsets, and customise floating chat and radial menus. Use /setup for the guide or /rw settings to configure features.",
     "Punchline": "Customise your FFXIV interface, chat and wardrobe.",
     "ApplicableVersion": "any",
@@ -52,13 +52,13 @@
       "radial"
     ],
     "RepoUrl": "https://github.com/RihannaW43/RionPlugins",
-    "DownloadLinkInstall": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.14/Rion.zip",
-    "DownloadLinkUpdate": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.14/Rion.zip",
-    "DownloadLinkTesting": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.14/Rion.zip",
-    "LastUpdate": 1798571498,
+    "DownloadLinkInstall": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.15/Rion.zip",
+    "DownloadLinkUpdate": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.15/Rion.zip",
+    "DownloadLinkTesting": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.15/Rion.zip",
+    "LastUpdate": 1798574617,
     "DownloadCount": 0,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "Copy chat messages, preview and open web links, double-click the dice to shuffle, and pin or reorder groups per persona."
+    "Changelog": "Select text directly across chat messages. Click a link to review its destination in a centred warning. Native context menus take priority over floating chat."
   }
 ]
