@@ -36,7 +36,7 @@
     "Name": "Rion's UI",
     "InternalName": "Rion",
     "Author": "Rion",
-    "AssemblyVersion": "0.13.10.0",
+    "AssemblyVersion": "0.13.11.0",
     "Description": "Switch personas and outfits, organise inventory and gearsets, and customise floating chat and radial menus. Use /setup for the guide or /rw settings to configure features.",
     "Punchline": "Customise your FFXIV interface, chat and wardrobe.",
     "ApplicableVersion": "any",
@@ -52,13 +52,13 @@
       "radial"
     ],
     "RepoUrl": "https://github.com/RihannaW43/RionPlugins",
-    "DownloadLinkInstall": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.10/Rion.zip",
-    "DownloadLinkUpdate": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.10/Rion.zip",
-    "DownloadLinkTesting": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.10/Rion.zip",
-    "LastUpdate": 1798502842,
+    "DownloadLinkInstall": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.11/Rion.zip",
+    "DownloadLinkUpdate": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.11/Rion.zip",
+    "DownloadLinkTesting": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.11/Rion.zip",
+    "LastUpdate": 1798503225,
     "DownloadCount": 0,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "Character preview controls for rotation, pan, cursor zoom to 8x, reset, backdrop removal and vanilla or rendered appearance."
+    "Changelog": "Compact preview swap and reset icons. Check and refresh the rendered preview appearance. Filter the grey floor under the character."
   }
 ]
