@@ -60,5 +60,39 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "Changelog": "Select text directly across chat messages. Click a link to review its destination in a centred warning. Native context menus take priority over floating chat."
+  },
+  {
+    "Author": "Rion",
+    "Name": "Rion's Mod Converter",
+    "InternalName": "RionsModConverter",
+    "AssemblyVersion": "0.2.2.0",
+    "Description": "Retarget Penumbra clothing and accessories to another same-slot item and any playable race. Create new mods, add variants or convert in place with backups. Preserve unchanged MDLs for manual editing in XIV Instant Edit. Open with /rmod.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "penumbra",
+      "modding",
+      "gear",
+      "conversion"
+    ],
+    "CategoryTags": [
+      "Modding"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Reconstruct male and female clothing mods without changing their models.",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/RihannaW43/RionPlugins",
+    "IconUrl": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/rionsmodconverter-icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/RionsModConverter.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/RionsModConverter.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/RionsModConverter.zip",
+    "LastUpdate": 1798583196,
+    "DownloadCount": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "Changelog": "Equipment and race retargeting, three output modes, optional preview, and conversion attempt diagnostics. MDL bytes remain unchanged. API 15 testing build."
   }
 ]
