@@ -36,7 +36,7 @@
     "Name": "Rion's UI",
     "InternalName": "Rion",
     "Author": "Rion",
-    "AssemblyVersion": "0.13.15.0",
+    "AssemblyVersion": "0.13.16.0",
     "Description": "Switch personas and outfits, organise inventory and gearsets, and customise floating chat and radial menus. Use /setup for the guide or /rw settings to configure features.",
     "Punchline": "Customise your FFXIV interface, chat and wardrobe.",
     "ApplicableVersion": "any",
@@ -52,14 +52,14 @@
       "radial"
     ],
     "RepoUrl": "https://github.com/RihannaW43/RionPlugins",
-    "DownloadLinkInstall": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.15/Rion.zip",
-    "DownloadLinkUpdate": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.15/Rion.zip",
-    "DownloadLinkTesting": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.15/Rion.zip",
-    "LastUpdate": 1798574617,
+    "DownloadLinkInstall": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.16/Rion.zip",
+    "DownloadLinkUpdate": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.16/Rion.zip",
+    "DownloadLinkTesting": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.16/Rion.zip",
+    "LastUpdate": 1798606160,
     "DownloadCount": 0,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "Select text directly across chat messages. Click a link to review its destination in a centred warning. Native context menus take priority over floating chat."
+    "Changelog": "Correct sender names on outgoing and saved tells. Use the native target menu for nearby chat speakers and clear overlapping chat panes while it is open."
   },
   {
     "Author": "Rion",
