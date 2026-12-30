@@ -36,7 +36,7 @@
     "Name": "Rion's UI",
     "InternalName": "Rion",
     "Author": "Rion",
-    "AssemblyVersion": "0.15.1.0",
+    "AssemblyVersion": "0.15.2.0",
     "Description": "Switch personas and outfits, organise inventory and gearsets, and customise floating chat and radial menus. Use /setup for the guide or /rw settings to configure features.",
     "Punchline": "Customise your FFXIV interface, chat and wardrobe.",
     "ApplicableVersion": "any",
@@ -52,14 +52,14 @@
       "radial"
     ],
     "RepoUrl": "https://github.com/RihannaW43/RionPlugins",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.1/Rion.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.1/Rion.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.1/Rion.zip",
-    "LastUpdate": 1798656998,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.2/Rion.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.2/Rion.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.2/Rion.zip",
+    "LastUpdate": 1798658333,
     "DownloadCount": 0,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "Native channel selector, themed chat backgrounds, clearer text and hidden scrollbars. Improved GIF recording, full-colour previews and pause controls."
+    "Changelog": "Native chat sizing and tabs, plain channel name, hidden scrollbar artwork and a setup walkthrough for selected features. Messenger uses main settings."
   },
   {
     "Author": "Rion",
