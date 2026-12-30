@@ -36,7 +36,7 @@
     "Name": "Rion's UI",
     "InternalName": "Rion",
     "Author": "Rion",
-    "AssemblyVersion": "0.13.16.0",
+    "AssemblyVersion": "0.14.0.0",
     "Description": "Switch personas and outfits, organise inventory and gearsets, and customise floating chat and radial menus. Use /setup for the guide or /rw settings to configure features.",
     "Punchline": "Customise your FFXIV interface, chat and wardrobe.",
     "ApplicableVersion": "any",
@@ -52,14 +52,14 @@
       "radial"
     ],
     "RepoUrl": "https://github.com/RihannaW43/RionPlugins",
-    "DownloadLinkInstall": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.16/Rion.zip",
-    "DownloadLinkUpdate": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.16/Rion.zip",
-    "DownloadLinkTesting": "https://github.com/RihannaW43/RionPlugins/releases/download/rion-v0.13.16/Rion.zip",
-    "LastUpdate": 1798606160,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.14.0/Rion.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.14.0/Rion.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.14.0/Rion.zip",
+    "LastUpdate": 1798653732,
     "DownloadCount": 0,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "Correct sender names on outgoing and saved tells. Use the native target menu for nearby chat speakers and clear overlapping chat panes while it is open."
+    "Changelog": "Native game chat with link previews and tinted controls. Integrated XIV Instant Messenger by NightmareXIV. Searchable settings and simplified persona and outfit editors. Retired outfit history, diagnostics and HUD layouts."
   },
   {
     "Author": "Rion",
