@@ -1,0 +1,65 @@
+name: Build Rion 0.15.8 testing
+on:
+  push:
+    branches: [testing]
+    paths:
+      - 'Rion/0.15.8/Rion-0.15.8-source.zip'
+      - '.github/workflows/rion-0.15.8.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Fetch API 15 references (pinned distribution)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $zip = Join-Path $env:RUNNER_TEMP 'dalamud.zip'
+          $dir = Join-Path $env:RUNNER_TEMP 'dalamud'
+          Invoke-WebRequest 'https://raw.githubusercontent.com/goatcorp/dalamud-distrib/ddf50339dda22fc62a2bfbb9d578ae91d64c8e64/latest.zip' -OutFile $zip
+          Expand-Archive $zip $dir
+          if (!(Test-Path (Join-Path $dir 'Dalamud.dll'))) { throw 'Dalamud references missing' }
+          "DALAMUD_LIB=$dir" >> $env:GITHUB_ENV
+      - name: Unpack corresponding source
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          Expand-Archive 'Rion/0.15.8/Rion-0.15.8-source.zip' 'build-src'
+      - name: Compile and test
+        shell: pwsh
+        working-directory: build-src
+        run: |
+          $ErrorActionPreference = 'Stop'
+          dotnet build Source/Rion.csproj -c Release "-p:DalamudLib=$env:DALAMUD_LIB"
+          if ($LASTEXITCODE -ne 0) { throw 'Plugin build failed' }
+          dotnet run --project Tests/test.csproj -c Release
+          if ($LASTEXITCODE -ne 0) { throw 'Regression tests failed' }
+          python pack.py
+          if ($LASTEXITCODE -ne 0) { throw 'Packaging failed' }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Rion-0.15.8-verified
+          path: |
+            build-src/Rion.zip
+            Rion/0.15.8/Rion-0.15.8-source.zip
+          if-no-files-found: error
+      - name: Stage verified binary on hotfix branch only
+        if: github.ref == 'refs/heads/testing'
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          Copy-Item build-src/Rion.zip Rion/0.15.8/Rion.zip
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add Rion/0.15.8/Rion.zip
+          git commit -m 'Stage compiled and tested Rion 0.15.8'
+          if ($LASTEXITCODE -ne 0) { throw 'Commit failed' }
+          git push origin HEAD:refs/heads/testing
+          if ($LASTEXITCODE -ne 0) { throw 'Push failed' }
