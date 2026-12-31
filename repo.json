@@ -36,7 +36,7 @@
     "Name": "Rion's UI",
     "InternalName": "Rion",
     "Author": "Rion",
-    "AssemblyVersion": "0.15.4.0",
+    "AssemblyVersion": "0.15.5.0",
     "Description": "Switch personas and outfits, organise inventory and gearsets, and customise floating chat and radial menus. Use /setup for the guide or /rw settings to configure features.",
     "Punchline": "Customise your FFXIV interface, chat and wardrobe.",
     "ApplicableVersion": "any",
@@ -52,14 +52,14 @@
       "radial"
     ],
     "RepoUrl": "https://github.com/RihannaW43/RionPlugins",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.4/Rion.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.4/Rion.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.4/Rion.zip",
-    "LastUpdate": 1798677652,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.5/Rion.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.5/Rion.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.5/Rion.zip",
+    "LastUpdate": 1798679043,
     "DownloadCount": 0,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "Fix appearance material resets and apply saved Glamourer rules and mod associations; improve toggle group sorting, anchors, optional off designs and Messenger tab-only header."
+    "Changelog": "Urgent appearance recovery: restored unlocked Glamourer persona and clothing scopes with linked mods; no automatic toggles unless opted in; native Customize+ profiles, no temporary overrides. /rw repair and /rw clear cplus."
   },
   {
     "Author": "Rion",
