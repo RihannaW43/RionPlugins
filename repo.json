@@ -54,15 +54,15 @@
     "RepoUrl": "https://github.com/RihannaW43/RionPlugins",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.5/Rion.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.5/Rion.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/testing/Rion/0.15.7/Rion.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/testing/Rion/0.15.8/Rion.zip",
     "LastUpdate": 1798679043,
     "DownloadCount": 0,
     "IsHide": false,
     "IsTestingExclusive": false,
     "Changelog": "Urgent appearance recovery: restored unlocked Glamourer persona and clothing scopes with linked mods; no automatic toggles unless opted in; native Customize+ profiles, no temporary overrides. /rw repair and /rw clear cplus.",
-    "TestingAssemblyVersion": "0.15.7.0",
+    "TestingAssemblyVersion": "0.15.8.0",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "Testing: on-character toggle markers only, draggable character-relative positions, portrait/GIF group carousel, automatic dismiss, optional inline scrolling, persona-specific persistent toggle layers. Studio detects the selected mod's emote and numbered idle/sitting/doze pose; ambiguous options can be selected manually. Glamourer remains unlocked, with native design rules and mod associations."
+    "TestingChangelog": "Testing: same carousel renderer as persona/outfits for toggle groups, search and subgroup filtering, shared portrait/design/details editor for toggles, animations and props. Clean close with no wardrobe hub reopening. Glamourer and Studio playback unchanged."
   },
   {
     "Author": "Rion",
