@@ -54,15 +54,15 @@
     "RepoUrl": "https://github.com/RihannaW43/RionPlugins",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.5/Rion.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.5/Rion.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/testing/Rion/0.15.5/Rion.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/testing/Rion/0.15.6/Rion.zip",
     "LastUpdate": 1798679043,
     "DownloadCount": 0,
     "IsHide": false,
     "IsTestingExclusive": false,
     "Changelog": "Urgent appearance recovery: restored unlocked Glamourer persona and clothing scopes with linked mods; no automatic toggles unless opted in; native Customize+ profiles, no temporary overrides. /rw repair and /rw clear cplus.",
-    "TestingAssemblyVersion": "0.15.5.0",
+    "TestingAssemblyVersion": "0.15.6.0",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "Testing channel ready. No newer test build available yet."
+    "TestingChangelog": "Testing: persistent draggable/resizable menus, independent Character and Inventory placement, movable toggle group labels and connector points, model-based anchors. Appearance logic unchanged."
   },
   {
     "Author": "Rion",
