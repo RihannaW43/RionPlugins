@@ -36,7 +36,7 @@
     "Name": "Rion's UI",
     "InternalName": "Rion",
     "Author": "Rion",
-    "AssemblyVersion": "0.15.8.0",
+    "AssemblyVersion": "0.15.9.0",
     "Description": "Switch personas and outfits, organise inventory and gearsets, and customise floating chat and radial menus. Use /setup for the guide or /rw settings to configure features.",
     "Punchline": "Customise your FFXIV interface, chat and wardrobe.",
     "ApplicableVersion": "any",
@@ -52,17 +52,17 @@
       "radial"
     ],
     "RepoUrl": "https://github.com/RihannaW43/RionPlugins",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.8/Rion.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.8/Rion.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/testing/Rion/0.15.8/Rion.zip",
-    "LastUpdate": 1798694534,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.9/Rion.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/main/Rion/0.15.9/Rion.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/RihannaW43/RionPlugins/testing/Rion/0.15.9/Rion.zip",
+    "LastUpdate": 1798696231,
     "DownloadCount": 0,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "Resizable and movable menus; on-character toggle markers with persistent character-relative placement, shared searchable persona/outfit-style toggle carousel and subgroups; persistent persona-specific toggle layers; matching portrait/GIF editors for toggles, animations and props; Studio automatic emote and numbered pose detection, with manual overrides. Clean overlay dismissal. Glamourer remains unlocked and retains saved application rules and mod associations; native Customize+ profiles.",
-    "TestingAssemblyVersion": "0.15.8.0",
+    "Changelog": "Appearance hotfix: enabled persona toggles always apply last, including after outfit/profile changes and once the actor settles. Automatic local-character Penumbra redraw after persona switch/login (configurable), /rw redraw and Redraw character settings action. Glamourer stays unlocked and its saved design rules/mod associations are retained.",
+    "TestingAssemblyVersion": "0.15.9.0",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "Testing: same carousel renderer as persona/outfits for toggle groups, search and subgroup filtering, shared portrait/design/details editor for toggles, animations and props. Clean close with no wardrobe hub reopening. Glamourer and Studio playback unchanged."
+    "TestingChangelog": "Appearance hotfix: enabled persona toggles always apply last, including after outfit/profile changes and once the actor settles. Automatic local-character Penumbra redraw after persona switch/login (configurable), /rw redraw and Redraw character settings action. Glamourer stays unlocked and its saved design rules/mod associations are retained."
   },
   {
     "Author": "Rion",
